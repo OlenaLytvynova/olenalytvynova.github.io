@@ -1,20 +1,22 @@
 .story-hero.page-head .wrap {
   min-height: 0;
-  grid-template-columns: minmax(0, 1fr) 180px;
-  gap: clamp(24px, 5vw, 64px);
+  padding-block: 56px 64px;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 32px;
+  align-items: end;
   text-align: left;
 }
 .story-hero h1 {
   font-family: var(--font);
-  font-size: clamp(32px, 5.15vw, 64px);
+  font-size: clamp(28px, 4vw, 44px);
   line-height: 1.1;
 }
 .story-nav { margin-bottom: 20px; }
 .story-nav a { color: inherit; }
 .story-lead {
-  max-width: 67ch;
-  margin-top: 20px;
-  font-size: clamp(18px, 2.1vw, 22px);
+  max-width: 60ch;
+  margin-top: 16px;
+  font-size: clamp(18px, 2vw, 21px);
 }
 .story-motif {
   width: 150px;
@@ -53,6 +55,9 @@
 }
 .story-body .byline { margin-top: 2.5em; }
 @media (max-width: 760px) {
-  .story-hero.page-head .wrap { grid-template-columns: minmax(0, 1fr); }
+  .story-hero.page-head .wrap {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 40px 44px;
+  }
   .story-motif { display: none; }
 }
