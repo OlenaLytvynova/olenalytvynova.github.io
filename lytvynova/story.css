@@ -84,5 +84,5 @@
 .collage-bottom { grid-area: 2 / 2; }
 
 @media (max-width: 700px) {
-  .story-body { font-size: 17px; }
+  .story-body { font-size: 19px; }
 }
